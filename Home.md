@@ -1,1 +1,13 @@
-Welcome to the wisdom-utils-json wiki!
+欢迎来到Wisdom wiki,在这里你可以找到关于wisdom-utils-json项目的一些开发文档。
+
+## 前言 ##
+
+json是一种轻量级的数据交换格式。易于人阅读和编写。同时也易于机器解析和生成。    
+本人主要从事流媒体开发，在项目中时常使用到json。
+
+
+ 目录 
+=================
++ [json](#json)
+
+## json ##
